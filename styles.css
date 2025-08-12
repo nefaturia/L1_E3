@@ -1,0 +1,64 @@
+body {
+  background-color: lightblue;
+}
+
+
+div p{
+  font-family: "Edu NSW ACT Cursive", cursive;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+
+h1 {
+  font-family: "Bitcount Prop Single", system-ui;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0;
+    
+}
+
+h4 {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: purple;
+}
+
+h1 {
+  color: darkgreen;
+}
+
+h2 {
+  color: darkgoldenrod;
+}
+
+.Goodbye h3 {
+  color: blue;
+}
+
+div p {
+  color: #fff;
+}
+
+h5 {
+  color: orange;
+}
+
+h6 {
+  color: red;
+}
+
+.font p {
+  color: rgb(100, 100, 185);
+}
+
+img {
+  width: 250px;
+}
